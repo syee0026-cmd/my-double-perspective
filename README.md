@@ -8,6 +8,33 @@
 
 [下载 ZIP](https://github.com/syee0026-cmd/my-double-perspective/archive/refs/heads/main.zip) · [查看完整规则](SKILL.md) · [复制通用提示词](#通用提示词)
 
+## 把链接发给 AI
+
+把下面这一行发给有联网和安装权限的 AI。它能否直接安装，取决于客户端。
+
+```text
+请从 https://github.com/syee0026-cmd/my-double-perspective 安装并启用 my-double-perspective 这个 Skill。按 README 里适合当前客户端的方法安装，验证后进入分身模式，阴阳一下我：我做了三版计划，一次都没执行。
+```
+
+### 自动安装说明
+
+仅在用户要求安装时操作。只安装到用户指定的客户端，未指定时用当前客户端。先检查同名技能，保留已有的本地定制版。只想读规则或体验一次时，直接读取 [SKILL.md 原文](https://raw.githubusercontent.com/syee0026-cmd/my-double-perspective/main/SKILL.md)，无需写入文件。
+
+**支持 [Skills CLI](https://github.com/vercel-labs/skills) 的客户端**可用 GitHub 地址安装。以下命令适用于 Codex，需安装 Git 和 Node.js 22.20 或更高版本。Claude Code 把 `codex` 换为 `claude-code`，Cursor 换为 `cursor`。默认示例安装到当前用户的技能目录，去掉 `-g` 可只安装到当前项目。
+
+```sh
+npx --yes skills@1.12.2 add https://github.com/syee0026-cmd/my-double-perspective --skill my-double-perspective -a codex -g -y
+```
+
+**WorkBuddy 桌面端**的[官方对话安装](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market#安装技能)目前只适用于技能市场。若当前 AI 可以联网、写文件且用户允许本地安装，可尝试按下文直接放入[用户技能目录](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/FAQ#迁移步骤)，然后检查客户端是否识别。WorkBuddy 和 CodeBuddy 的目录不同。
+
+**直接安装文件**适用于允许本地加载技能的工具。此技能独立运行，只需要一个 Markdown 文件。
+
+1. 从 `https://raw.githubusercontent.com/syee0026-cmd/my-double-perspective/main/SKILL.md` 获取 UTF-8 正文。若无法访问原文，读取仓库根目录的 `SKILL.md`。确认 YAML 中 `name` 为 `my-double-perspective` 且有 `description`，不要保存网页 HTML。
+2. 在客户端的技能目录下创建 `my-double-perspective` 文件夹，写入 `SKILL.md`。WorkBuddy 的完整路径为 `~/.workbuddy/skills/my-double-perspective/SKILL.md`。其他工具见下表。无需下载任何脚本，也无需提供聊天记录。
+3. 重新读取文件，核对正文，再在客户端技能列表中检查名称和启用状态。若只完成了写入，明确说明还未验证加载。若客户端要求刷新或新建会话，按其提示操作。WorkBuddy 没有识别时，按下方方法导入。
+4. 若没有安装权限，但可以阅读链接，可按用户要求在本轮对话模拟，说明尚未安装。安装成功后按用户要求调用，退出时恢复正常口吻。
+
 ## 在 WorkBuddy 里使用
 
 1. 下载上方 ZIP。若解压后上传文件夹，把 `my-double-perspective-main` 改名为 `my-double-perspective`，打开这层就能看到 `SKILL.md`。
