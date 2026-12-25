@@ -1,5 +1,5 @@
 interface:
   display_name: "另一个我"
-  short_description: "用我的视角思考、替我拟回复，也能切换口吻挑出我自己的双标"
+  short_description: "用我的口吻接话、找分歧、自然回怼，也能做分身访谈和盲测"
   brand_color: "#4D34B4"
-  default_prompt: "请用 $my-double-perspective 进入分身模式，听我讲完这件事，再用我的语气挑出最站不住脚的地方。"
+  default_prompt: "请用 $my-double-perspective 进入分身模式，像熟人一样聊。觉得我说得不对就直接告诉我哪句有问题。"
